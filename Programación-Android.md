@@ -3,7 +3,7 @@
 
 ## Requisitos funcionales
 
-La aplicación Android será de temática libre y deberá ser totalmente funcional y estar lo suficientemente probada como para no contener errores. La funcionalidad de la aplicación deberá cubrir los contenidos impartidos durante el primer y segundo trimestre. No obstante, podrán incorporarse otras funcionalidades no estudiadas o estudiadas parcialmente en clase, aunque su utilización deberá documentarse convenientemente.
+La aplicación Android deberá ser totalmente funcional y estar lo suficientemente probada como para no contener errores. La funcionalidad de la aplicación deberá cubrir los contenidos impartidos durante el primer y segundo trimestre. No obstante, podrán incorporarse otras funcionalidades no estudiadas o estudiadas parcialmente en clase, aunque su utilización deberá documentarse convenientemente.
 
 En este sentido, para el desarrollo de la app deberán utilizarse:
 * Lenguaje Kotlin (**obligatorio**)
