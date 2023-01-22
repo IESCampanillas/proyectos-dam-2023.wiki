@@ -1,5 +1,5 @@
-<a href="https://developer.android.com/docs" target="_blank"><img src="https://seeklogo.com/images/A/android-logo-E109D453E3-seeklogo.com.png" width="240px"></a>
-***
+<a href="https://developer.android.com/docs" target="_blank"><img src="https://github.com/IESCampanillas/proyectos-dam-2023/blob/master/imagenes/logo_android.png?raw=true" width="500px" /></a>
+
 
 ## Requisitos funcionales
 
@@ -26,9 +26,7 @@ En este sentido, para el desarrollo de la app deberán utilizarse:
 * Animaciones y elementos multimedia (vídeo, sonido).
 
 ## Acceso a los datos
-
-La persistencia se deberá realizar mediante una base de datos Firebase Storage o combinando ésta con una base de datos local SQLite (utilizando la librería **ROOM**), tal y como se estudió en clase. En cualquier caso, se deberá documentar convenientemente la opción elegida e incluir el esquema y/o estructurad de la base de datos. 
+La persistencia se deberá realizar mediante una base de datos Firebase Storage o combinando ésta con una base de datos local SQLite (utilizando la librería **ROOM**), tal y como se estudió en clase. En cualquier caso, se deberá documentar convenientemente la opción elegida e incluir el esquema E/R y/o estructura de la base de datos. 
 
 ## Aplicación instalable
-
 La aplicación debe estar compilada para ser instalada en un dispositivo Android. Se debe incluir obligatoriamente el fichero **APK** en el repositorio.
