@@ -1,3 +1,7 @@
+<img src="https://www.ingeniovirtual.com/wp-content/uploads/interfaz-de-usuario-UI.jpg" width="240px">
+
+***
+
 ## Requisitos mínimos
 
 Los criterios mínimos para el proyecto integrado en el módulo “Desarrollo de Interfaces” son:
