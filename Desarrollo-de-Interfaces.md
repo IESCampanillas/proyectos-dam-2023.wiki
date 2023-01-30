@@ -20,8 +20,9 @@ Crear un prototipo en Figma aplicando los criterios para el desarrollo de interf
 Crear un informe utilizando Power BI Desktop:
 
 * El informe deberá conectarse a la base de datos alimentada por Python para obtener la información.
-* Deberá contener, al menos, una tarjeta que muestre algún valor genérico relevante de la aplicación.
-* Deberá contener, al menos, un gráfico de columnas ordenador por uno de sus valores.
-* Deberá contener, al menos, un gráfico circular que muestre información importante adicional en el tooltip.
-* Deberá contener un slider que permita filtrar todos los valores de todos los gráficos.
-* Se valorará 
+* Deberá contener, al menos, una **tarjeta** que muestre algún valor genérico relevante de la aplicación.
+* Deberá contener, al menos, un **gráfico de columnas** ordenador por uno de sus valores.
+* Deberá contener, al menos, un **gráfico circular** que muestre información importante adicional en el _tooltip_.
+* Deberá contener, al menos, una **tabla** que muestre información importante de la aplicación.
+* Deberá contener un _**slider**_ que permita filtrar los valores de todos los gráficos.
+* Se valorará la inclusión de un **mapa coroplético** que muestre información según distintas zonas geográficas.
