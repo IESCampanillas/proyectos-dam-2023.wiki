@@ -26,3 +26,4 @@ Crear un informe utilizando Power BI Desktop:
 * Deberá contener, al menos, una **tabla** que muestre información importante de la aplicación.
 * Deberá contener un _**slider**_ que permita filtrar los valores de todos los gráficos.
 * Se valorará la inclusión de un **mapa coroplético** que muestre información según distintas zonas geográficas.
+* El informe deberá seguir la misma temática de colores y fuentes que la aplicación desarrollada.
