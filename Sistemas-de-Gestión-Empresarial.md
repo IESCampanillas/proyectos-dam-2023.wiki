@@ -25,3 +25,7 @@ Crear una salida por fichero, que será recogida por Power BI, utilizando Python
 * Se deberá instalar la librería Pandas.
 * Se deberán manipular los datos para limpiar y transformar según necesidades.
 * Finalmente, se deben almacenar dichos datos manipulados en un fichero que pueda ser ingestado por PowerBI.
+
+## Enlaces
+
+[https://www.dataknowsall.com/mongo.html](https://www.dataknowsall.com/mongo.html)
