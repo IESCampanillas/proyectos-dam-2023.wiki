@@ -12,6 +12,7 @@ A continuación se especifican los requisitos mínimos que debe incluir la aplic
 
 * Páginas y/o componentes que aíslen correctamente las diferentes funcionalidades.
 * Servicio/s para grabar datos y para proveer datos a la aplicación.
+* Servicio de traducción.
 * Inyección de dependencias.
 * Estructuras ngIf y ngFor.
 * Clase/s y/o interfaz/interfaces.
