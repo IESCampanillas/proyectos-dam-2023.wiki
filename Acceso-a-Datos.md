@@ -24,6 +24,7 @@ A continuación se especifican los requisitos mínimos que debe incluir la aplic
 * Almacenamiento en una base de datos, preferiblemente Firestore de Firebase aunque puede ser otra base de datos si se justifica convenientemente.
 * Autenticación de usuarios (Inicio de sesión, registro y eliminación de cuenta), preferiblemente con Firebase pero puede ser con otro sistema si se justifica convenientemente.
 
+## Opcional
 De forma opcional, la aplicación puede incluir:
 
 * Uso de la cámara de fotos.
