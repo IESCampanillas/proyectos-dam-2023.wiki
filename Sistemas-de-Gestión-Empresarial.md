@@ -1,5 +1,5 @@
 
-<img src="https://miro.medium.com/max/1000/1*c2BWl_6aR8qVp-eFXQVRaQ.jpeg" width="240px">
+<img src="https://www.ecured.cu/images/a/a8/Pandas_python.png" width="240px">
 
 ***
 
